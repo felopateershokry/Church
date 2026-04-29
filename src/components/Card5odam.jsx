@@ -1,19 +1,61 @@
-import React from 'react'
-import { Link } from 'react-router-dom';
-import './CourseCard.css'
+import React from "react";
+import { Link, useNavigate } from "react-router-dom";
+import "./CourseCard.css";
+import { db } from "../firebase";
+import { deleteDoc, doc } from "firebase/firestore";
+import { assets } from "../assets/assets";
 
-const CourseCard = ({ course }) => {
+const Card5odam = ({ course }) => {
+  const navigate = useNavigate();
 
-    return (
-        <Link to={'/single-khodam/' + course._id} onClick={() => scrollTo(0, 0)} className="course-card">
-            <img src={course.imageUrl} alt="" />
-            <div className="card-body">
-                <h3>{course.name}</h3>
-                <p className='amin'>{course.notes ? course.notes : ""}</p>
-            </div>
-        </Link>
+  const handleDelete = async (e) => {
+    e.preventDefault(); // Prevent navigating to single page when clicking delete
+    const confirmDelete = window.confirm(
+      "هل أنت متأكد أنك تريد حذف هذا الخادم؟"
+    );
+    if (!confirmDelete) return;
 
-    )
-}
+    try {
+      await deleteDoc(doc(db, "khodamboys2", course.id));
+      alert("تم الحذف بنجاح");
+      navigate(0); // Refresh page
+    } catch (error) {
+      console.error("Delete error:", error);
+    }
+  };
 
-export default CourseCard
+  const handleEdit = (e) => {
+    e.preventDefault(); // Prevent navigating to single page when clicking edit
+    navigate(`/edit/${course.id}`);
+  };
+
+  return (
+    <div className="course-card-wrapper">
+      <Link
+        to={`/single-khodam/${course.id}`}
+        onClick={() => scrollTo(0, 0)}
+        className="course-card"
+      >
+        <img
+          src={course.image || course.imagePreview || assets.home}
+          alt={course.name}
+        />
+        <div className="card-body">
+          <h3>{course.name}</h3>
+          <p className="amin">{course.notes ? course.notes : ""}</p>
+        </div>
+      </Link>
+
+      {/* <div className="card-actions">
+        <button onClick={handleEdit} className="edit-btn">
+          ✏️ تعديل
+        </button>
+        <button onClick={handleDelete} className="delete-btn">
+          🗑️ حذف
+        </button>
+      </div> */}
+    </div>
+  );
+};
+
+export default Card5odam;

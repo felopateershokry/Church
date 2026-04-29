@@ -1,61 +1,70 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { dummyKhodam } from "../assets/assets";
 import Card5odam from "../components/Card5odam";
-import './List5odam.css'
+import "./listPage.css";
+import { collection, getDocs } from "firebase/firestore";
+import { db } from "../firebase";
 
 function List5odam() {
-    const navigate = useNavigate();
+  const navigate = useNavigate();
+  const { input } = useParams();
 
-    const [allCourses, setAllCourses] = useState([]);
-    async function fetchallCourses() {
-        setAllCourses(dummyKhodam);
+  const [allCourses, setAllCourses] = useState([]);
+  const [filteredCourses, setFilteredCourses] = useState([]);
+
+  // Fetch all khodam from Firebase
+  useEffect(() => {
+    const fetchKhodam = async () => {
+      const snapshot = await getDocs(collection(db, "khodamboys2"));
+      const data = snapshot.docs.map((doc) => ({
+        id: doc.id, // use Firestore document ID
+        ...doc.data(),
+      }));
+      setAllCourses(data);
+    };
+    fetchKhodam();
+  }, []);
+
+  // Filter courses by input
+  useEffect(() => {
+    if (allCourses.length > 0) {
+      const tempCourses = allCourses.slice();
+      if (input) {
+        setFilteredCourses(
+          tempCourses.filter((item) =>
+            item.name.toLowerCase().includes(input.toLowerCase()),
+          ),
+        );
+      } else {
+        setFilteredCourses(tempCourses);
+      }
     }
+  }, [allCourses, input]);
 
-    const { input } = useParams();
-    const [filteredCourses, setFilteredCourses] = useState([]);
+  return (
+    <div className="course-list-container">
+      <div className="course-list-header">
+        <div>
+          <h1 className="course-list-title">الخدام</h1>
+          <div className="course-list-header-content">
+            <p className="course-list-breadcrumb">
+              <span className="breadcrumb-home">الرئيسية</span> /{" "}
+              <span>الخدام</span>
+            </p>
+            <button onClick={() => navigate("/add")} className="add-button">
+              اضافة خادم +{" "}
+            </button>
+          </div>
+        </div>
+      </div>
 
-    useEffect(() => {
-        fetchallCourses();
-    }, []);
-
-
-    useEffect(() => {
-        if (allCourses && allCourses.length > 0) {
-            const tempCourses = allCourses.slice();
-            input ? 
-                setFilteredCourses(
-                    tempCourses.filter(
-                        item => item.instructor.name.toLowerCase().includes(input.toLowerCase())
-                    )
-                )
-                : setFilteredCourses(tempCourses);
-        }
-    }
-        , [allCourses, input]);
-    
-    
-    return (
-        <>
-            <div className="course-list-container">
-                <div className="course-list-header">
-                    <div>
-                        <h1 className="course-list-title">
-                            الخدام
-                        </h1>
-                        <p className="course-list-breadcrumb">
-                            <span className="breadcrumb-home" onClick={() => navigate('/')}>الرئيسية</span> / <span>الخدام</span>
-                        </p>
-                    </div>
-                </div>
-                <div className="course-list-grid">
-                    {filteredCourses.map((course, index) => (
-                        <Card5odam key={index} course={course.instructor} />
-                    ))}
-                </div>
-            </div>
-        </>
-    )
+      <div className="course-list-grid">
+        {filteredCourses.map((course) => (
+          <Card5odam key={course.id} course={course} />
+        ))}
+      </div>
+    </div>
+  );
 }
 
-export default List5odam
+export default List5odam;

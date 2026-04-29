@@ -1,0 +1,136 @@
+    .add-khodam-container {
+    min-height: 100vh;
+    background: #f9fafb;
+    padding: 5rem 1.5rem;
+    direction: rtl;
+    font-family: 'Cairo', sans-serif;
+    }
+
+    .add-khodam-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #b91c1c;
+    margin-bottom: 2.5rem;
+    text-align: center;
+    }
+
+    .add-khodam-form {
+    max-width: 480px;
+    margin: auto;
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    }
+
+    .add-khodam-form input {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border-radius: 0.6rem;
+    border: 1px solid #d1d5db;
+    transition: all 0.25s ease;
+    }
+
+    .add-khodam-form input:focus {
+    outline: none;
+    border-color: #b91c1c;
+    box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.15);
+    }
+
+    .form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    }
+
+    .save-btn {
+    flex: 1;
+    background: linear-gradient(135deg, #b91c1c, #dc2626);
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem;
+    font-weight: 700;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    }
+
+    .save-btn:hover {
+    background: linear-gradient(135deg, #991b1b, #b91c1c);
+    }
+
+    .cancel-btn {
+    flex: 1;
+    background: #f3f4f6;
+    color: #374151;
+    border: none;
+    padding: 0.75rem;
+    font-weight: 600;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    }
+
+    .cancel-btn:hover {
+    background: #e5e7eb;
+    }
+    .image-upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    }
+
+    .image-placeholder {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #f3f4f6;
+    border: 2px dashed #b91c1c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b91c1c;
+    font-weight: 600;
+    text-align: center;
+    }
+
+    .image-upload img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .image-upload input[type="file"] {
+    font-size: 0.9rem;
+    }
+
+    .image-clickable {
+  cursor: pointer;
+  display: inline-block;
+}
+
+.image-clickable img,
+.image-clickable .image-placeholder {
+  transition: all 0.3s ease;
+}
+
+.image-clickable:hover img,
+.image-clickable:hover .image-placeholder {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(185, 28, 28, 0.35);
+}
+
+.image-clickable::after {
+  content: "اضغط لتغيير الصورة";
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #6b7280;
+  text-align: center;
+}

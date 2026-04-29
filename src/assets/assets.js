@@ -2,13 +2,19 @@ import logo from './download.jpeg'
 import home from './images.jpeg'
 import whatsapp from './whatsapp.png'
 import call from './phone-call.png'
+import pope from './pope3.jpg'
+import abona from "./ابونا فلتاؤس.jpg";
+import felo from './im11.png'
 
 
 export const assets = {
     logo,
     home,
     whatsapp,
-    call
+    call,
+    pope,
+    abona,
+    felo
 }
 
 // export const dummyEducatorData = {
@@ -68,210 +74,210 @@ export const assets = {
 //     "totalCourses": 8
 // }
 
-export const dummyKhodam = [
-        {
-        "instructor": {
-            "_id": "101",
-            "name": "سمير شحاته",
-            "imageUrl": home,
-            "phone": "01229241435",
-            "address": "Alexandria, Egypt",
-            "notes": "امين الخدمة",
-        },
-    },
-    {
-        "instructor": {
-            "_id": "102",
-            "name": "مايكل مجدي",
-            "imageUrl": home,
-            "phone": "01224241831",
-            "address": "Alexandria, Egypt",
-        },
-    },
-    {
-        "instructor": {
-            "_id": "103",
-            "name": "مارك ايهاب",
-            "imageUrl": home,
-            "phone": "01289328482",
-            "address": "Alexandria, Egypt",
-        },
-    },
-    {
-        "instructor": {
-            "_id": "104",
-            "name": "شنوده باسم",
-            "imageUrl": home,
-            "phone": "01551155090",
-            "address": "Alexandria, Egypt",
-        },
-    },
-    {
-        "instructor": {
-            "_id": "105",
-            "name": "كيرلس شكري",
-            "imageUrl": home,
-            "phone": "01276626863",
-            "address": "Alexandria, Egypt",
-        },
-    },
-    {
-        "instructor": {
-            "_id": "106",
-            "name": "فيلوباتير شكري",
-            "imageUrl": home,
-            "phone": "01225525117",
-            "address": "Alexandria, Egypt",
-        },
-    },
-]
+// export const dummyKhodam = [
+//         {
+//         "instructor": {
+//             "_id": "101",
+//             "name": "سمير شحاته",
+//             "imageUrl": home,
+//             "phone": "01229241435",
+//             "address": "Alexandria, Egypt",
+//             "notes": "امين الخدمة",
+//         },
+//     },
+//     {
+//         "instructor": {
+//             "_id": "102",
+//             "name": "مايكل مجدي",
+//             "imageUrl": home,
+//             "phone": "01224241831",
+//             "address": "Alexandria, Egypt",
+//         },
+//     },
+//     {
+//         "instructor": {
+//             "_id": "103",
+//             "name": "مارك ايهاب",
+//             "imageUrl": home,
+//             "phone": "01289328482",
+//             "address": "Alexandria, Egypt",
+//         },
+//     },
+//     {
+//         "instructor": {
+//             "_id": "104",
+//             "name": "شنوده باسم",
+//             "imageUrl": home,
+//             "phone": "01551155090",
+//             "address": "Alexandria, Egypt",
+//         },
+//     },
+//     {
+//         "instructor": {
+//             "_id": "105",
+//             "name": "كيرلس شكري",
+//             "imageUrl": home,
+//             "phone": "01276626863",
+//             "address": "Alexandria, Egypt",
+//         },
+//     },
+//     {
+//         "instructor": {
+//             "_id": "106",
+//             "name": "فيلوباتير شكري",
+//             "imageUrl": home,
+//             "phone": "01225525117",
+//             "address": "Alexandria, Egypt",
+//         },
+//     },
+// ]
 
 
-export const dummyData = [
+// export const dummyData = [
 
-    {
-        "student": {
-            "_id": "1",
-            "name": "امير يوسف",
-            "imageUrl": home,
-            "phone": "01281931772",
-            "address": "Alexandria, Egypt",
-            "date": "15/09/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "2",
-            "name": "روفائيل سامي",
-            "imageUrl": home,
-            "phone": "01279133490",
-            "address": "Alexandria, Egypt",
-            "date" : "29/04/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "3",
-            "name": "فيلوباتير اشرف",
-            "imageUrl": home,
-            "phone": "01278503038",
-            "address": "Alexandria, Egypt",
-            "date" : "12/10/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "4",
-            "name": "فادي بطرس",
-            "imageUrl": home,
-            "phone": "01201995421",
-            "address": "Alexandria, Egypt",
-            "date" : "21/08/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "5",
-            "name": "يوسف اشرف",
-            "imageUrl": home,
-            "phone": "01286179980",
-            "address": "Alexandria, Egypt",
-            "date" : "09/04/2007",
-        },
-    },
-        {
-        "student": {
-            "_id": "6",
-            "name": "يوليوس ناجي",
-            "imageUrl": home,
-            "phone": "01289667929",
-            "address": "Alexandria, Egypt",
-            "date" : "27/11/2008",
-        },
-    },
+//     {
+//         "student": {
+//             "_id": "1",
+//             "name": "امير يوسف",
+//             "imageUrl": home,
+//             "phone": "01281931772",
+//             "address": "Alexandria, Egypt",
+//             "date": "15/09/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "2",
+//             "name": "روفائيل سامي",
+//             "imageUrl": home,
+//             "phone": "01279133490",
+//             "address": "Alexandria, Egypt",
+//             "date" : "29/04/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "3",
+//             "name": "فيلوباتير اشرف",
+//             "imageUrl": home,
+//             "phone": "01278503038",
+//             "address": "Alexandria, Egypt",
+//             "date" : "12/10/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "4",
+//             "name": "فادي بطرس",
+//             "imageUrl": home,
+//             "phone": "01201995421",
+//             "address": "Alexandria, Egypt",
+//             "date" : "21/08/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "5",
+//             "name": "يوسف اشرف",
+//             "imageUrl": home,
+//             "phone": "01286179980",
+//             "address": "Alexandria, Egypt",
+//             "date" : "09/04/2007",
+//         },
+//     },
+//         {
+//         "student": {
+//             "_id": "6",
+//             "name": "يوليوس ناجي",
+//             "imageUrl": home,
+//             "phone": "01289667929",
+//             "address": "Alexandria, Egypt",
+//             "date" : "27/11/2008",
+//         },
+//     },
     
-    {
-        "student": {
-            "_id": "7",
-            "name": "بيشوي روماني",
-            "imageUrl": home,
-            "phone": "01272516972",
-            "address": "Alexandria, Egypt",
-            "date" : "07/02/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "8",
-            "name": "امجد مجدي",
-            "imageUrl": home,
-            "phone": "01274750834",
-            "address": "Alexandria, Egypt",
-            "date" : "27/09/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "9",
-            "name": "مينا هاني",
-            "imageUrl": home,
-            "phone": "01025789538",
-            "address": "Alexandria, Egypt",
-            "date" : "27/04/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "10",
-            "name": "يوسف ياسر",
-            "imageUrl": home,
-            "phone": "01286182334",
-            "address": "Alexandria, Egypt",
-            "date" : "02/06/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "11",
-            "name": "بيشوي صبحي",
-            "imageUrl": home,
-            "phone": "01270310796",
-            "address": "البيت يمين باب الكنيسه الباب عليه رسمه كف يد بجوار البازار الدور التاني",
-            "date" : "??/??/????",
-        },
-    },
+//     {
+//         "student": {
+//             "_id": "7",
+//             "name": "بيشوي روماني",
+//             "imageUrl": home,
+//             "phone": "01272516972",
+//             "address": "Alexandria, Egypt",
+//             "date" : "07/02/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "8",
+//             "name": "امجد مجدي",
+//             "imageUrl": home,
+//             "phone": "01274750834",
+//             "address": "Alexandria, Egypt",
+//             "date" : "27/09/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "9",
+//             "name": "مينا هاني",
+//             "imageUrl": home,
+//             "phone": "01025789538",
+//             "address": "Alexandria, Egypt",
+//             "date" : "27/04/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "10",
+//             "name": "يوسف ياسر",
+//             "imageUrl": home,
+//             "phone": "01286182334",
+//             "address": "Alexandria, Egypt",
+//             "date" : "02/06/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "11",
+//             "name": "بيشوي صبحي",
+//             "imageUrl": home,
+//             "phone": "01270310796",
+//             "address": "البيت يمين باب الكنيسه الباب عليه رسمه كف يد بجوار البازار الدور التاني",
+//             "date" : "??/??/????",
+//         },
+//     },
 
-    {
-        "student": {
-            "_id": "12",
-            "name": "فيلوباتير ميشيل",
-            "imageUrl": home,
-            "phone": "01210635391",
-            "address": "Alexandria, Egypt",
-            "date" : "06/08/2009",
-        },
-    },
-    {
-        "student": {
-            "_id": "13",
-            "name": "مارك مدحت",
-            "imageUrl": home,
-            "phone": "01552618951",
-            "address": "Alexandria, Egypt",
-            "date" : "??/??/????",
-        },
-    },
-    {
-        "student": {
-            "_id": "14",
-            "name": "كيرلس سعيد",
-            "imageUrl": home,
-            "phone": "01200684450",
-            "address": "بيت مريم ياسر الدور الثالث",
-            "date" : "??/??/????",
-        },
-    },
-]
+//     {
+//         "student": {
+//             "_id": "12",
+//             "name": "فيلوباتير ميشيل",
+//             "imageUrl": home,
+//             "phone": "01210635391",
+//             "address": "Alexandria, Egypt",
+//             "date" : "06/08/2009",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "13",
+//             "name": "مارك مدحت",
+//             "imageUrl": home,
+//             "phone": "01552618951",
+//             "address": "Alexandria, Egypt",
+//             "date" : "??/??/????",
+//         },
+//     },
+//     {
+//         "student": {
+//             "_id": "14",
+//             "name": "كيرلس سعيد",
+//             "imageUrl": home,
+//             "phone": "01200684450",
+//             "address": "بيت مريم ياسر الدور الثالث",
+//             "date" : "??/??/????",
+//         },
+//     },
+// ]
 
 // export const dummyCourses = [
 //     {

@@ -1,0 +1,284 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+:root {
+  --primary-red: #ff2e2e;
+  --dark-bg: #0b0b0b;
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --border-red: rgba(255, 0, 0, 0.35);
+  --text-soft: #eaeaea;
+  --shadow-red: rgba(255, 0, 0, 0.35);
+}
+
+.whatsapp-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #25d36618;
+  margin-left: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.whatsapp-icon img {
+  width: 100%;
+  height: 100%;
+  transition: 0.2s ease;
+}
+
+.whatsapp-icon:hover {
+  background-color: #ffffff33;
+  transform: scale(1.12);
+}
+
+.whatsapp-icon:hover img {
+  transform: scale(1.2);
+}
+
+.single-container {
+  direction: rtl;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #000, #1a0000);
+  color: #fff;
+  font-family: "Cairo", "Poppins", sans-serif;
+  animation: fadeUp 1s ease-out both;
+}
+
+.single-card {
+  background: var(--glass-bg);
+  border-radius: 22px;
+  padding: 40px;
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  gap: 35px;
+  align-items: center;
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-red);
+  box-shadow: 0 12px 45px var(--shadow-red);
+  transition: 0.4s ease;
+}
+
+.single-card:hover {
+  transform: translateY(-6px) scale(1.01);
+}
+
+.student-img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--primary-red);
+  box-shadow: 0 10px 30px rgba(255, 0, 0, 0.45);
+  transition: 0.4s ease;
+}
+
+.student-img:hover {
+  transform: scale(1.06);
+}
+
+.student-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.student-name {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--primary-red);
+  text-shadow: 0 0 14px rgba(255, 0, 0, 0.45);
+}
+
+.student-info p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--text-soft);
+}
+
+.student-info span {
+  color: var(--primary-red);
+  font-weight: 700;
+}
+
+.student-address {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.student-notes {
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid var(--primary-red);
+  padding: 14px 16px;
+  border-radius: 12px;
+  max-height: 140px;
+  overflow-y: auto;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-soft);
+}
+
+.student-notes::-webkit-scrollbar {
+  width: 6px;
+}
+
+.student-notes::-webkit-scrollbar-thumb {
+  background-color: var(--primary-red);
+  border-radius: 10px;
+}
+
+.back-btn {
+  margin-top: 25px;
+  align-self: flex-start;
+  background: linear-gradient(135deg, #ff2e2e, #c80000);
+  color: #fff;
+  border: none;
+  padding: 12px 36px;
+  border-radius: 14px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 22px rgba(255, 0, 0, 0.35);
+}
+
+.back-btn:hover {
+  transform: translateY(-3px);
+}
+
+.single-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+  justify-content: flex-start;
+}
+
+.single-actions button {
+  width: auto !important;
+  flex: 0 0 auto !important;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  backdrop-filter: blur(8px);
+}
+
+.edit-btn {
+  background: rgba(255, 188, 80, 0.8);
+  color: #1b1b1b;
+  border-color: rgba(255, 190, 90, 0.6);
+  box-shadow: 0 4px 14px rgba(255, 170, 60, 0.35);
+}
+
+.edit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(255, 190, 80, 0.8);
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #ff4d4d, #b00000);
+  color: #fff;
+  border-color: rgba(255, 80, 80, 0.6);
+  box-shadow: 0 4px 14px rgba(255, 0, 0, 0.4);
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(255, 60, 60, 0.9);
+}
+
+.single-actions button:active {
+  transform: scale(0.95);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .single-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .student-img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .student-name {
+    font-size: 1.7rem;
+  }
+
+  .back-btn {
+    align-self: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .single-card {
+    padding: 24px;
+  }
+
+  .student-img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .student-name {
+    font-size: 1.45rem;
+  }
+
+  .student-info p {
+    font-size: 0.95rem;
+  }
+
+  .student-notes {
+    max-height: 120px;
+  }
+
+  .single-actions {
+    justify-content: center;
+    max-width: fit-content;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+  }
+}

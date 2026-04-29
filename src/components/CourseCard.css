@@ -87,3 +87,55 @@
     font-size: 1rem;
   }
 }
+
+.card-actions {
+  display: flex;
+  justify-content: flex; /* Align buttons to the right for RTL */
+  gap: 10px; /* Space between buttons */
+  margin-top: 8px;
+}
+
+.card-actions .edit-btn,
+.card-actions .delete-btn {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-weight: bold;
+}
+
+/* Edit Button */
+.card-actions .edit-btn {
+  background-color: #f0b400; /* Yellow/orange */
+  color: #fff;
+}
+
+.card-actions .edit-btn:hover {
+  background-color: #e09e00;
+}
+
+/* Delete Button */
+.card-actions .delete-btn {
+  background-color: #e74c3c; /* Red */
+  color: #fff;
+}
+
+.card-actions .delete-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Optional: make buttons smaller on mobile */
+@media (max-width: 768px) {
+  .card-actions {
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .card-actions .edit-btn,
+  .card-actions .delete-btn {
+    font-size: 12px;
+    padding: 3px 8px;
+  }
+}

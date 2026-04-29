@@ -1,0 +1,120 @@
+.course-list-container {
+  position: relative;
+  direction: rtl; /* Arabic layout */
+  padding: 5rem 2rem 0 2rem;
+  text-align: right;
+  min-height: 100vh;
+  background: #f9fafb;
+  font-family: "Cairo", sans-serif;
+}
+
+/* Larger screens padding */
+@media (min-width: 768px) {
+  .course-list-container {
+    padding-left: 9rem;
+    padding-right: 9rem;
+  }
+}
+
+/* Header */
+.course-list-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+/* On wider screens, side-by-side layout */
+@media (min-width: 768px) {
+  .course-list-header {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Title */
+.course-list-title {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #b91c1c; /* Deep red */
+  margin: 0;
+  text-shadow: 0 0 8px rgba(185, 28, 28, 0.25);
+}
+
+/* Breadcrumb */
+.course-list-breadcrumb {
+  color: #6b7280;
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+.breadcrumb-home {
+  color: #b91c1c;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-home:hover {
+  color: #dc2626; /* lighter red */
+}
+
+/* Grid for cards */
+.course-list-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 3rem 0;
+  padding: 0 0.5rem;
+}
+
+/* Responsive grid layout */
+@media (min-width: 600px) {
+  .course-list-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .course-list-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .course-list-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Optional subtle fade-in for cards */
+.course-list-grid > * {
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Add button styling */
+.add-button {
+  background-color: #b91c1c;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #dc2626;
+  box-shadow: 0 4px 12px rgba(185, 28, 28, 0.3);
+}
